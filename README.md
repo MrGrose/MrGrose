@@ -20,7 +20,3 @@ FastAPI · PostgreSQL · Redis · AI/LLM
 - Идемпотентность, transactional outbox и надежная фоновая обработка
 - Производительность SQL и проектирование схем данных
 - Практическое применение LLM, RAG и гибридного поиска
-
-## Контакты
-
-<a href="mailto:grachev.backend@gmail.com">grachev.backend@gmail.com</a>
